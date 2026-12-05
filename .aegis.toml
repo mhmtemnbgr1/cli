@@ -8,11 +8,3 @@ max_llm_pr_ratio = 0.4
 
 [memory]
 top_k = 3
-
-# LLM'li demo (Aegis #131): yalnızca Ollama'lı self-hosted runner'da (aegis-llm.yml) çalışır.
-# num_ctx verilmezse Ollama uzun istemleri sessizce keser; timeout ilk model yüklemesi için.
-[agents.analyst]
-provider = "ollama"
-model = "qwen2.5-coder:7b"
-num_ctx = 16384
-timeout_seconds = 600

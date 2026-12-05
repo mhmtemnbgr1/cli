@@ -9,7 +9,6 @@ permissions:
 
 jobs:
   review:
-    if: ${{ !contains(github.event.pull_request.labels.*.name, 'llm-demo') }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
